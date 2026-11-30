@@ -86,7 +86,7 @@ Consequently, lifecycle management in RecordWeb is an organisational capability 
 
 ## Identifying Agents Alongside Records ## {#section-record-agents}
 
-RecordWeb uses the same identifier scheme, `did:rwp`, both for Records and for the parties that bear responsibility for them — an owning organisational unit, a controller, someone asserting or attesting a fact, a source adapter capturing data, or a party approving a deletion.
+RecordWeb uses the same identifier scheme, `did:rec`, both for Records and for the parties that bear responsibility for them — an owning organisational unit, a controller, someone asserting or attesting a fact, a source adapter capturing data, or a party approving a deletion.
 
 To keep this distinction explicit rather than implicit, RWP defines a separate category, the **AgentRecord**, aligned with the general notion of an *agent* from the PROV provenance model [[PROVO]]: something that bears responsibility for an entity, an activity, or another agent's actions, without itself being the thing being tracked (see also [Record Identity](https://recordweb.github.io/rwp/#chapter-agentrecord)).
 
